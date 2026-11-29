@@ -2,3 +2,6 @@
 .DS_Store
 .superpowers/
 .worktrees/
+# aidd run records (raw tool output with absolute paths); .aidd/ settings and decisions stay tracked
+/.aidd/autonomous-review/
+/.aidd/issue-implement/
