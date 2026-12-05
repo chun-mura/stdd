@@ -1,5 +1,10 @@
 # stdd
 
+> [!WARNING]
+> **stdd は退役した (2026-12-05)。このリポジトリは archive する。新しく使い始めないこと。**
+> 代わりに、aidd の `test-perspectives` の導出表 (stdd の手法の選び方と導出表の規則を取り込んだ) と `issue-implement` の mutation testing の段、trailofbits の `mutation-testing` skill を使う。経緯は chun-mura/aidd#362。
+> 以下は退役前の説明で、今後は更新しない。
+
 科学的根拠に基づいたテスト設計手法カタログ・手法選択ガイド・テストスイート品質評価を提供するプラグイン。Claude Code・Codex・Cursor で使える。
 
 **棲み分け**: process は superpowers、汎用 task (test-perspectives 等) は aidd、テスト設計手法 (ケース導出・スイート品質評価) が stdd。UI ドメイン特化は uidd。
